@@ -1,0 +1,69 @@
+internal/i18n/terminal_tools.go
+  s_af7d7de9fb0341::t_9130a2482756fb 1043
+internal/workbench/terminal_scrollbar.go
+  s_af7d7de9fb0341::t_652b4e1638bf45 75-77,83,86
+  s_af7d7de9fb0341::t_b584877f01b808 67-74,78-82,84-85,87-88
+internal/workbench/terminal_gutter.go
+  s_af7d7de9fb0341::t_d0b2169f3bad7f 279-283,285-286
+internal/workbench/terminal_page.go
+  s_af7d7de9fb0341::t_9130a2482756fb 39,138
+internal/i18n/chinese.go
+  s_af7d7de9fb0341::t_9130a2482756fb 3169
+internal/workbench/terminal_link_paint.go
+  s_af7d7de9fb0341::t_d0b2169f3bad7f 13
+internal/term/selection.go
+  s_af7d7de9fb0341::t_9130a2482756fb 217-222
+internal/workbench/terminal_wrap_test.go
+  s_af7d7de9fb0341::t_11151ffa7f95c2 69-72
+  s_af7d7de9fb0341::t_1b28b031b0425f 1-29,36,42,45,48,51,55-68,73-118
+  s_af7d7de9fb0341::t_4f4a4db37dee46 52-54
+  s_af7d7de9fb0341::t_58d47f7976dcc8 30-35
+  s_af7d7de9fb0341::t_16084f62228d5c 37-41
+  s_af7d7de9fb0341::t_b4b6c6c8ff1268 43-44
+  s_af7d7de9fb0341::t_efe2eceea87cad 46-47
+  s_af7d7de9fb0341::t_ae84c510091d2a 49-50
+  s_af7d7de9fb0341::t_6f4dd1b85ff376 119-120
+internal/i18n/traditional.go
+  s_af7d7de9fb0341::t_9130a2482756fb 3169
+internal/workbench/terminal_menu.go
+  s_af7d7de9fb0341::t_9130a2482756fb 35,464-467
+  s_af7d7de9fb0341::t_4f4a4db37dee46 331-334
+internal/i18n/english.go
+  s_af7d7de9fb0341::t_9130a2482756fb 3169
+internal/workbench/terminal_link.go
+  s_af7d7de9fb0341::t_b584877f01b808 112
+internal/workbench/terminal.go
+  s_af7d7de9fb0341::t_b584877f01b808 518,2498,2698,3321-3333,3353
+  s_af7d7de9fb0341::t_9130a2482756fb 191
+  s_af7d7de9fb0341::t_9ad5ca7561df98 192-194
+  s_af7d7de9fb0341::t_d769047c85a57e 3334-3335
+internal/workbench/terminal_paint.go
+  s_af7d7de9fb0341::t_8e5da585b07396 596-613,622,639,642,648-650,657-664,673,676-681,690,699-700,704,719-721,730-733,778,781
+  s_af7d7de9fb0341::t_11151ffa7f95c2 807,837,839-840
+  s_af7d7de9fb0341::t_c3560c37600139 779-780
+internal/workbench/terminal_selection.go
+  s_af7d7de9fb0341::t_d0b2169f3bad7f 430-431,448,464-472
+  s_af7d7de9fb0341::t_b584877f01b808 933-936
+  s_af7d7de9fb0341::t_11151ffa7f95c2 730-732,773,783-789
+internal/workbench/terminal_wrap.go
+  s_af7d7de9fb0341::t_fd34de48d576fd 1-19,23-25,30,32-62,65-72,81-89,93-102,113-184
+  s_af7d7de9fb0341::t_4f4a4db37dee46 26-29,31
+  s_af7d7de9fb0341::t_d0b2169f3bad7f 20-22,63-64,73-80,90-92,106-112
+  s_af7d7de9fb0341::t_d825a0c7edeae9 103-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9247585635614b9631faa93c39a69ba231ad96a9",
+  "prompts": {},
+  "sessions": {
+    "s_af7d7de9fb0341": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8cd888bcffeBnI98eO6fHvgdB",
+        "model": "unknown"
+      },
+      "human_author": "liujc25 <liujc25@lenovo.com>"
+    }
+  }
+}
