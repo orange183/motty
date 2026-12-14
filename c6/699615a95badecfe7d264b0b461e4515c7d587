@@ -1,0 +1,51 @@
+internal/workbench/terminal.go
+  s_af7d7de9fb0341::t_36b817a738471a 618
+internal/workbench/terminal_menu.go
+  s_af7d7de9fb0341::t_36b817a738471a 332,465
+internal/i18n/english.go
+  s_af7d7de9fb0341::t_36b817a738471a 3170
+internal/workbench/terminal_wrap_test.go
+  s_af7d7de9fb0341::t_43b3f12bb819c8 11-61
+internal/workbench/workbench.go
+  s_af7d7de9fb0341::t_36b817a738471a 269,1139
+internal/workbench/settings_search.go
+  s_af7d7de9fb0341::t_36b817a738471a 260
+internal/workbench/icons/wrap-text.svg
+  s_af7d7de9fb0341::t_36b817a738471a 1-3
+internal/workbench/persist.go
+  s_af7d7de9fb0341::t_36b817a738471a 167,757,1534
+internal/i18n/traditional.go
+  s_af7d7de9fb0341::t_36b817a738471a 3170
+internal/workbench/persist_records.go
+  s_af7d7de9fb0341::t_36b817a738471a 305
+internal/workbench/broadcast.go
+  s_af7d7de9fb0341::t_36b817a738471a 595-596
+internal/workbench/settings_paint.go
+  s_af7d7de9fb0341::t_36b817a738471a 571
+internal/i18n/chinese.go
+  s_af7d7de9fb0341::t_36b817a738471a 3170
+internal/i18n/terminal_tools.go
+  s_af7d7de9fb0341::t_36b817a738471a 1044
+internal/workbench/settings_reset.go
+  s_af7d7de9fb0341::t_36b817a738471a 61
+internal/workbench/paint.go
+  s_af7d7de9fb0341::t_36b817a738471a 126,3749
+internal/workbench/terminal_wrap.go
+  s_af7d7de9fb0341::t_36b817a738471a 26-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c6699615a95badecfe7d264b0b461e4515c7d587",
+  "prompts": {},
+  "sessions": {
+    "s_af7d7de9fb0341": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8cd888bcffeBnI98eO6fHvgdB",
+        "model": "unknown"
+      },
+      "human_author": "liujc25 <liujc25@lenovo.com>"
+    }
+  }
+}
