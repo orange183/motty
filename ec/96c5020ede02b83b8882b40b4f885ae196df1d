@@ -1,0 +1,38 @@
+website/content/docs/connections/hosts-and-authentication.zh.mdx
+  s_af7d7de9fb0341::t_f6d4bb3d33615b 94
+internal/workbench/persist.go
+  s_af7d7de9fb0341::t_11c14091c23e12 301,991,1486
+website/content/docs/connections/hosts-and-authentication.mdx
+  s_af7d7de9fb0341::t_f6d4bb3d33615b 121-122
+internal/workbench/host_management_test.go
+  s_af7d7de9fb0341::t_ba2d1f4b61c072 52-88,142,147
+  s_af7d7de9fb0341::t_66282d54e12fa7 89-91
+  s_af7d7de9fb0341::t_cd132a624229e9 143-146
+internal/workbench/host_columns.go
+  s_af7d7de9fb0341::t_f6d4bb3d33615b 103,202-204,208-215
+  s_af7d7de9fb0341::t_11c14091c23e12 43-44,78-81,88-89,105-107,129,207,218-222,226,261
+  s_af7d7de9fb0341::t_46b4644e9f927d 104,174-176,178-180,192,194-195,197,205,227
+  s_af7d7de9fb0341::t_4af7e8ca1a3b30 40-42
+  s_af7d7de9fb0341::t_5e710d1cabde1b 206
+  s_af7d7de9fb0341::t_bc293ecfff41bf 216-217
+  s_af7d7de9fb0341::t_25c74dfc153320 223-225
+  s_af7d7de9fb0341::t_5e06fde3fc3e7c 228
+internal/workbench/persist_records.go
+  s_af7d7de9fb0341::t_11c14091c23e12 345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ec96c5020ede02b83b8882b40b4f885ae196df1d",
+  "prompts": {},
+  "sessions": {
+    "s_af7d7de9fb0341": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8cd888bcffeBnI98eO6fHvgdB",
+        "model": "unknown"
+      },
+      "human_author": "liujc25 <liujc25@lenovo.com>"
+    }
+  }
+}
