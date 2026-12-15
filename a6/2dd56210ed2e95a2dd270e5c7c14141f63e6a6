@@ -1,0 +1,23 @@
+internal/workbench/host_management_test.go
+  s_af7d7de9fb0341::t_c16910b7f07b7d 20-43
+  s_af7d7de9fb0341::t_c70db44c12c52b 44-50
+internal/workbench/paint.go
+  s_af7d7de9fb0341::t_c70db44c12c52b 3101,3124,3191,3254,3293,3389,3391,3639
+  s_af7d7de9fb0341::t_3c6016d8795a11 3099-3100,3102-3108,3117,3121-3123,3125-3126,3165-3170,3178,3182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a62dd56210ed2e95a2dd270e5c7c14141f63e6a6",
+  "prompts": {},
+  "sessions": {
+    "s_af7d7de9fb0341": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8cd888bcffeBnI98eO6fHvgdB",
+        "model": "unknown"
+      },
+      "human_author": "liujc25 <liujc25@lenovo.com>"
+    }
+  }
+}
