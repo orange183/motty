@@ -1,0 +1,61 @@
+internal/i18n/chinese.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 3537
+internal/workbench/persist_records.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 344
+internal/i18n/terminal_tools.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 1370
+internal/workbench/host_columns.go
+  s_af7d7de9fb0341::t_a5cbac6bb56962 41-42,77,84,167,179,183,187-192,204-205,212,214,217,220
+  s_af7d7de9fb0341::t_2c1d289d8833f2 1-40,44-76,79-83,85-92,96,98-166,168-178,180-182,184-186,193-203,207-211,215-216,218-219,221-266,268
+  s_af7d7de9fb0341::t_384070d2fb9f21 43,78,97,206,213
+  s_af7d7de9fb0341::t_548fb36a1fe478 93-95
+  s_af7d7de9fb0341::t_20690952d83356 267
+  s_af7d7de9fb0341::t_064717930f5369 269-271
+internal/workbench/host_management_test.go
+  s_af7d7de9fb0341::t_dfbcb5ec57a175 86-91
+  s_af7d7de9fb0341::t_4ecafd8ab73dc2 49,52-67,71-72,93,97-117
+  s_af7d7de9fb0341::t_23bb7c7328c50c 70
+  s_af7d7de9fb0341::t_b073084b2b0151 73-75
+  s_af7d7de9fb0341::t_384070d2fb9f21 76-78
+  s_af7d7de9fb0341::t_c399003b88a543 69,85,92
+  s_af7d7de9fb0341::t_d9891e7c28e433 68
+  s_af7d7de9fb0341::t_15c8da72a28cce 44-48
+  s_af7d7de9fb0341::t_f3ad44fcddbe76 50-51
+  s_af7d7de9fb0341::t_c90d9cf0157eb0 79-84
+  s_af7d7de9fb0341::t_e5cb580c92724e 94-96
+internal/workbench/host_fields.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 106-109
+internal/workbench/persist.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 300,989,1483
+internal/workbench/host_tree.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 63,98-99,474
+website/content/docs/connections/hosts-and-authentication.mdx
+  s_af7d7de9fb0341::t_073d15d4c58694 118-122
+internal/workbench/host_side.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 125-128
+internal/i18n/traditional.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 3537
+website/content/docs/connections/hosts-and-authentication.zh.mdx
+  s_af7d7de9fb0341::t_073d15d4c58694 92-95
+internal/i18n/english.go
+  s_af7d7de9fb0341::t_37cabe2f301fe6 3537
+internal/workbench/paint.go
+  s_af7d7de9fb0341::t_15c8da72a28cce 3052-3057,3063-3064,3068,3077,3087-3088,3090,3092,3096-3110,3115
+  s_af7d7de9fb0341::t_8865efb3e9ccd0 3116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "13f47eda60dddad955484fd116e01d7e116395c3",
+  "prompts": {},
+  "sessions": {
+    "s_af7d7de9fb0341": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8cd888bcffeBnI98eO6fHvgdB",
+        "model": "unknown"
+      },
+      "human_author": "liujc25 <liujc25@lenovo.com>"
+    }
+  }
+}
